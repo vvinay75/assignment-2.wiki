@@ -10,6 +10,13 @@
 
 2)Login: Create 2 buttons login, register. 
  
+ANSWER:
+![](https://github.com/vvinay75/assignment-2/blob/master/Screenshot%20(65).png?raw=true)
+
+•	On clicking register button, page needs to transition to register page. 
+
+ANSWER:
+
 	
 
 https://github.com/vvinay75/assignment-2/blob/master/Screenshot%20(53).png?raw=true
