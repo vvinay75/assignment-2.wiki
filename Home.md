@@ -26,7 +26,7 @@ ANSWER:
 
 ![](https://github.com/vvinay75/assignment-2/blob/master/Screenshot%20(54).png?raw=true)
 
-3)Home page should use any available external web service about map like traffic information at a Location. Location should have auto-complete feature for input.
+3)Home page should use any available external web service about map  at a Location. Location should have auto-complete feature for input.
 
 ANS:
 ![](https://github.com/vvinay75/assignment-2/blob/master/Screenshot%20(57).png?raw=true)
