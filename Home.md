@@ -26,6 +26,12 @@ ANS:
 ![](https://github.com/vvinay75/assignment-2/blob/master/Screenshot%20(59).png?raw=true)
 
 ![](https://github.com/vvinay75/assignment-2/blob/master/Screenshot%20(57).png?raw=true)
+![](https://github.com/vvinay75/assignment-2/blob/master/Screenshot%20(58).png?raw=true)
+![](https://github.com/vvinay75/assignment-2/blob/master/Screenshot%20(56).png?raw=true)
+![](https://github.com/vvinay75/assignment-2/blob/master/Screenshot%20(67).png?raw=true)
+![](https://github.com/vvinay75/assignment-2/blob/master/Screenshot%20(68).png?raw=true)
+![](https://github.com/vvinay75/assignment-2/blob/master/Screenshot%20(53).png?raw=true)
+
 
 
 
