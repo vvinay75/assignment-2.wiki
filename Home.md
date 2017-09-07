@@ -8,5 +8,9 @@
 ![](https://github.com/vvinay75/assignment-2/blob/master/LOGIN%20PAGE.JPG?raw=true)
 ![](https://github.com/vvinay75/assignment-2/blob/master/HOME%20PAGE.PNG?raw=true)
 
+2)Login: Create 2 buttons login, register. 
+ 
+	
+
 https://github.com/vvinay75/assignment-2/blob/master/Screenshot%20(53).png?raw=true
 Welcome to the assignment-2 wiki!
