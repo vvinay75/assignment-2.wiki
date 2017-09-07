@@ -14,10 +14,15 @@ ANSWER:
 
 ![](https://github.com/vvinay75/assignment-2/blob/master/Screenshot%20(65).png?raw=true)
 
-•	On clicking register button, page needs to transition to register page. 
+•	On clicking register button, page needs to transition to register page.
+Register: Should have a form to take basic information from the user.
 
 ANSWER:
 ![](https://github.com/vvinay75/assignment-2/blob/master/Screenshot%20(54).png?raw=true)
+
+ Home page should use any available external web service about map like traffic information at a Location. Location should have auto-complete feature for input.
+
+
 
 	
 
