@@ -17,7 +17,7 @@ ANSWER:
 •	On clicking register button, page needs to transition to register page. 
 
 ANSWER:
-
+![](https://github.com/vvinay75/assignment-2/blob/master/Screenshot%20(54).png?raw=true)
 
 	
 
